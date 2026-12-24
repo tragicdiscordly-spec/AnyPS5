@@ -4289,7 +4289,7 @@ std::vector<std::pair<std::size_t, std::size_t>>& DifferingSnapshotSpans(std::sp
 
 bool Recorder::KeepInputMirrors() {
 #ifdef _WIN32
-    return RuntimeSwitches::Set(RuntimeSwitch::KeepInputMirrors);
+    return !RuntimeSwitches::Set(RuntimeSwitch::NoKeepInputMirrors);
 #else
     return false;
 #endif

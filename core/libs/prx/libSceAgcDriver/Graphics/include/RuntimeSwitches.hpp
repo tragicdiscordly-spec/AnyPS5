@@ -49,7 +49,7 @@ enum class RuntimeSwitch : std::size_t {
     BindlessKeepRecent,
     SplitWaveGroups,
     NoShadowOverlayCache,
-    KeepInputMirrors,
+    NoKeepInputMirrors,
     NoParallelTableCompare,
     Count,
 };

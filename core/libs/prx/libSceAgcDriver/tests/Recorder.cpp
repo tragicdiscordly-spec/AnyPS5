@@ -23813,7 +23813,7 @@ int main(int argc, char** argv) {
         }
         if (argc == 2 && std::string_view(argv[1]) == "--kept-input-mirrors-only") {
             if (!Recorder::KeepInputMirrors() || !Recorder::DrawInputMirrors() || DrawPipelineEnabled()) {
-                std::cout << "skipped, APS5_KEEP_INPUT_MIRRORS is not set, is not built for this platform, mirrors are off or APS5_DRAW_PIPELINE is set\n";
+                std::cout << "skipped, APS5_NO_KEEP_INPUT_MIRRORS is set, kept mirrors are not built for this platform, mirrors are off or APS5_DRAW_PIPELINE is set\n";
                 return 77;
             }
             if (!device.GetContext().HostMemoryType(~0u)) {
